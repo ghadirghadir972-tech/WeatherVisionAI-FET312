@@ -1,0 +1,5 @@
+aşama,eğitilen,eğitilebilir / toplam
+B1 (yalnızca başlık),classifier,"(14091, 2237963)"
+B2 (features[14:] + başlık),features[14:18] + classifier,"(1695435, 2237963)"
+B2 (features[10:] + başlık),features[10:18] + classifier,"(2052875, 2237963)"
+B3 (tümü),features[0:18] + classifier,"(2237963, 2237963)"

@@ -1,0 +1,61 @@
+{
+ "final_variant": "A3",
+ "lr": 0.001,
+ "class_weighted": false,
+ "channels": [
+  32,
+  64,
+  128,
+  256
+ ],
+ "steps": [
+  {
+   "varyant": "A1",
+   "parametre": 94667,
+   "val_macro_f1": 0.6878701025578426,
+   "val_accuracy": 0.7172827172827173,
+   "best_epoch": 27,
+   "epochs_run": 30,
+   "dakika": 9.0
+  },
+  {
+   "varyant": "A2",
+   "parametre": 94891,
+   "val_macro_f1": 0.7493688026648629,
+   "val_accuracy": 0.7552447552447552,
+   "best_epoch": 29,
+   "epochs_run": 30,
+   "dakika": 9.0
+  },
+  {
+   "varyant": "A3",
+   "parametre": 391723,
+   "val_macro_f1": 0.8194931769587451,
+   "val_accuracy": 0.8161838161838162,
+   "best_epoch": 29,
+   "epochs_run": 30,
+   "dakika": 8.9
+  }
+ ],
+ "lr_check": [
+  {
+   "lr": 0.001,
+   "val_macro_f1": 0.8194931769587451,
+   "val_accuracy": 0.8161838161838162,
+   "best_epoch": 29,
+   "epochs_run": 30
+  },
+  {
+   "lr": 0.0003,
+   "val_macro_f1": 0.7909595742270791,
+   "val_accuracy": 0.7942057942057942,
+   "best_epoch": 27,
+   "epochs_run": 30
+  }
+ ],
+ "runs": [
+  "A3_lr0.001_cw0_seed42",
+  "A3_lr0.001_cw0_seed123",
+  "A3_lr0.001_cw0_seed2026"
+ ]
+}
